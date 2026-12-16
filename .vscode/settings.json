@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": ["src", "tests"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": ["lib/**/*.jar"],
+    "files.exclude": { "local-db": true, ".mysql": true, "out": true, "bin": true },
+    "java.debug.settings.enableRunDebugCodeLens": true
+}
+

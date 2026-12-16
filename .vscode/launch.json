@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "library management system_f42550c3"
+    },
+    {
+      "name": "Run Library Management",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "Launcher",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
